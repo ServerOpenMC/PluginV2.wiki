@@ -8,6 +8,9 @@ Si vous avez modifié pleins de fichiers pour différentes raisons, faites un co
 Ensuite cliquez sur Commit and Push pour faire le commit et le mettre sur votre repo
 oubliez pas de recliquez sur la notification “Commit anyway and push”
 
+![image](https://github.com/user-attachments/assets/07926e04-876d-499c-84c4-47d0d0b99a48)
+
+
 ### **2️⃣ Etape 2 : Transvaser ses commits**
 - Aller sur github et sur votre repo. Vous voyez donc “This branch is X commit ahead” c’est a dire que votre commit est bien sur le repo, ensuite vous pouvez cliquez sur le bouton “Contribute”, vous pouvez donc “Open pull request” 
 
