@@ -9,6 +9,7 @@ Vous cliquerez donc sur New Issue afin de la créer
 **2️⃣ Etape 2 : La décrire**
 
 Mettez comme nom un tag : [FEATURE], [BUG], ...
+
 Et suivez la template. 
 
 ### ❔ Des questions ou des difficultés ?
