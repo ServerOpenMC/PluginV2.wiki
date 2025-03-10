@@ -5,5 +5,5 @@
 
 # Cahier des Charges 
 * ## 🏙️ [Les Villes]() 
-*  * ## 🌐 [Information Globale]()
-*  * ## 🎨 [Les GUI]()
+> * ## 🌐 [Information Globale]()
+> * ## 🎨 [Les GUI]()
