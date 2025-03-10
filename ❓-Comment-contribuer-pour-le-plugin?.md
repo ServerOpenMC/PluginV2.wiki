@@ -26,23 +26,14 @@ Maintenant il manque plus qu'à appuyer sur “Create pull request”
 Exemple de pull request :
 
 > [BUG] Patch de la pomme
-
 > ## Pour que votre Pull Request soit accepté, il vous faut :
-
 > * Votre code suit-il le [Code de Conduite](https://github.com/ServerOpenMC/PluginV2/blob/master/CODE_OF_CONDUCT.md) ? : oui
-
 > * Votre code se compile-il en local ? : oui
-
 > * Avez-vous supprimez au maximum les imports non utilisé? : oui
-
 > * Fournissez un Profileur (/spark profiler) lorsque vous éxécuter vos commandes, méthodes : lien du profileur
-
-
 > * Les Issues corrigé(e)s : #29 #1
-
-
+> 
 > ## Decrivez vos changements
-
 > J'ai corrigé le bug de la pomme
 
 ### **3️⃣ Etape 3 : Suivre sa Pull Request**
