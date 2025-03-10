@@ -1,4 +1,15 @@
 ## Documentation OpenMC
 ***
 
+### Description
+***
+Bienvenue sur la petite documentation d'OpenMC ! 
+Vous y trouverez des tutoriels pour ceux qui veulent commencer.
+Mais aussi le cahier des charges du plugin!
+
 ⚠️ Le wiki est en construction
+
+## Merci a tout les contributeur !
+<a href="https://github.com/ServerOpenMC/PluginV2/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=ServerOpenMC/PluginV2" />
+</a>
