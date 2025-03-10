@@ -6,6 +6,8 @@ Bienvenue sur la petite documentation d'OpenMC !
 Vous y trouverez des tutoriels pour ceux qui veulent commencer.
 Mais aussi le cahier des charges du plugin!
 
+Pour ceux qui veulent commencer,
+
 ⚠️ Le wiki est en construction
 
 ## Merci a tout les contributeur !
