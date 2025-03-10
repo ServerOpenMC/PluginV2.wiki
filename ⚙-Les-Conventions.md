@@ -1,5 +1,3 @@
-## ⚙ Les Conventions
-***
 Les conventions, d'après [cette page](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html) sur le site d'Oracle, sont les suivantes :
 Les noms doivent être en anglais, peu importe la chose nommée.
 
