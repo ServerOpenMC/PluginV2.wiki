@@ -23,17 +23,18 @@ Maintenant il manque plus qu'à appuyer sur “Create pull request”
 
 ![image](https://github.com/user-attachments/assets/66e690ed-1711-4fc8-bd53-ec5680d84296)
 
-Exemple de pull request
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-96329622-7fff-c55a-6948-e557d4b2ddc6"><p dir="ltr" style="line-height:1.38;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:13pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Exemple :&nbsp;</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
-[BUG] Corrige le bug avec les pommesEcrivez une description complète, séparez les paragraphes par uneligne blanche, expliquez le problème, avec du contexte si nécessaire,focalisez-vous sur comment vous l'avez résolu, l'objectif est d'écrireun patch que les reviewers et le futur vous pourrez lire et expliquerNotez les issues qui sont résolues via ce patchRésous: #123Voir aussi: #456, #789
---
+Exemple de pull request :
+[BUG] Patch de la pomme
+`## Pour que votre Pull Request soit accepté, il vous faut :`
+`* Votre code suit-il le [Code de Conduite](https://github.com/ServerOpenMC/PluginV2/blob/master/CODE_OF_CONDUCT.md) ? : oui`
+`* Votre code se compile-il en local ? : oui`
+`* Avez-vous supprimez au maximum les imports non utilisé? : oui`
+`* Fournissez un Profileur (/spark profiler) lorsque vous éxécuter vos commandes, méthodes : lien du profileur`
 
+`* Les Issues corrigé(e)s : #29 #1`
 
-</div></b><!--EndFragment-->
-</body>
-</html>
+`## Decrivez vos changements`
+`J'ai corrigé le bug de la pomme`
 
 ### **3️⃣ Etape 3 : Suivre sa Pull Request**
 - Suivez votre Pull Request, des mainteneurs pourront demander des changements à votre pull request
