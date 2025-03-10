@@ -1,4 +1,5 @@
-# Tutoriel 
+# Le Github
+* ## ⚙️ Conventions
 * ## ❓ Comment contribuer ?
 * ## ❓ Comment faire une issue ?
 
