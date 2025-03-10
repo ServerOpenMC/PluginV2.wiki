@@ -1,5 +1,5 @@
 # Le Github
-* ## ⚙️ Conventions
+* ## ⚙️ [Conventions](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99-Les-Conventions)
 * ## ❓ Comment contribuer ?
 * ## ❓ Comment faire une issue ?
 
