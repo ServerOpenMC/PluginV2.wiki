@@ -1,9 +1,9 @@
-Tutoriel 
+## Tutoriel 
 ***
 * ❓ Comment contribuer ?
 * ❓ Comment faire une issue ?
 
-Cahier des Charges 
+## Cahier des Charges 
 ***
 * 🏙️ Les Villes
  * 🌐 Information Globale
