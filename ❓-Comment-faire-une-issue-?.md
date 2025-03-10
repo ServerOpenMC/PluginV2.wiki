@@ -1,7 +1,7 @@
 Une issue peut etre utilisé pour report un bug ou bien faire une proposition de features sans abus
 _vérifier bien si une issue est identique à la votre_
 
-**1️⃣ Etape 1 : La crée **
+**1️⃣ Etape 1 : La crée**
 Vous cliquerez donc sur New Issue afin de la créer
 ![image](https://github.com/user-attachments/assets/fc9d6113-ee26-48fa-8aee-64e48e441011)
 
