@@ -28,3 +28,6 @@ Maintenant il manque plus qu'à appuyer sur “Create pull request”
 Corrigez tous les conflits si il y en a.
 Quand vous écrivez des commentaires, écrivez des phrases construites, sans argot.
 Il est préférable qu'une PR sois merge par quelqu'un d'autre que son auteur Avant de merge je m'assure que le code se compile et s'exécute sans problèmes, ni erreur.
+
+### ❔ Des questions ou des difficultés ?
+On vous invite donc à aller sur le [serveur discord](https://discord.com/invite/aywen) dans le salon taverne-devs-3d
