@@ -1,10 +1,12 @@
+Avant de contribuer, assurez vous que les modifications que vous souhaitez apporter ne sont pas déjà en cours de développement !
+
 ### **1️⃣ Etape 1 : Faire des petits commits par changement**
 - Séléctionner les fichiers pour faire un commit 
 
 ![](https://cdn.discordapp.com/attachments/1345688397502480457/1348718547689410651/image.png?ex=67d07b87&is=67cf2a07&hm=299137179b323f89345ea7ff8977ae969a1a36f07304bdb288c15d463146e5f5&)
 
 _pensez à mettre un nom correct [Cahier des charges OpenMC](https://docs.google.com/document/d/1QU_pwbeKoN26U19evfb7_A3lwaDBT9XQMSfhabZLfMw/edit?pli=1&tab=t.i8l50ub4iajs#heading=h.bojelfzf1l12)_
-Si vous avez modifié pleins de fichiers pour différentes raisons, faites un commit par changements, par exemple si vous modifiez un GUI et que vous ajoutez une menu faites un commit Changement du Menu Tata et Création du Menu des VIlles
+Plus petit, mieux c'est. Envoyer une seule pull request par bugfix ou fonctionnalité, Ne pas changer du code qui n'est pas lié à votre changement, C'est mieux de faire plein de petites PR plutôt qu'une grande, Les grandes pull requests mettent du temps à être approuvées et peuvent être rejetées pour cette raison.
 Ensuite cliquez sur Commit and Push pour faire le commit et le mettre sur votre repo
 oubliez pas de recliquez sur la notification “Commit anyway and push”
 
@@ -23,3 +25,6 @@ Maintenant il manque plus qu'à appuyer sur “Create pull request”
 
 ### **3️⃣ Etape 3 : Suivre sa Pull Request**
 - Suivez votre Pull Request, des mainteneurs pourront demander des changements à votre pull request
+Corrigez tous les conflits si il y en a.
+Quand vous écrivez des commentaires, écrivez des phrases construites, sans argot.
+Il est préférable qu'une PR sois merge par quelqu'un d'autre que son auteur Avant de merge je m'assure que le code se compile et s'exécute sans problèmes, ni erreur.
