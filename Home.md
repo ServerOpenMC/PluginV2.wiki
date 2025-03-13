@@ -1,4 +1,4 @@
-### ![](https://github.com/ServerOpenMC/.github/blob/master/brandkit/logo.png)
+<center> ![](https://github.com/ServerOpenMC/.github/blob/master/brandkit/logo_title.png) </center>
 
 ### Description
 ***
