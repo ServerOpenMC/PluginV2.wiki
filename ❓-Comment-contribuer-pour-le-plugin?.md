@@ -1,4 +1,6 @@
 Avant de contribuer, assurez vous que les modifications que vous souhaitez apporter ne sont pas déjà en cours de développement !
+Et si vous n'avez point d'idée de faire quoi, allez voir le Millestones est dans chaque version il y aura forcément des choses à faire !
+https://github.com/ServerOpenMC/PluginV2/milestones
 
 ### **1️⃣ Etape 1 : Faire des petits commits par changement**
 - Séléctionner les fichiers pour faire un commit 
