@@ -15,4 +15,4 @@ Vous devrez donc lancer votre serveur via le paper.jar que vous avez installez p
 Ensuite il vous manquera plus qu'a faire une installation basique en pensant à mettre les plugins dans le dossier plugins préalablement généré.
 
 ### ❔ Des questions ou des difficultés ?
-On vous invite donc à aller sur le [serveur discord](https://discord.com/invite/aywen) dans le salon taverne-devs-3d
+On vous invite donc à aller sur le [serveur discord](https://discord.gg/aywen-communaute-1161296442577653802) dans le salon taverne-devs-3d
