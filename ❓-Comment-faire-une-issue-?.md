@@ -13,4 +13,4 @@ Mettez comme nom un tag : [FEATURE], [BUG], ...
 Et suivez la template. 
 
 ### ❔ Des questions ou des difficultés ?
-On vous invite donc à aller sur le [serveur discord](https://discord.com/invite/aywen) dans le salon taverne-devs-3d
+On vous invite donc à aller sur le [serveur discord](https://discord.gg/aywen-communaute-1161296442577653802) dans le salon taverne-devs-3d
