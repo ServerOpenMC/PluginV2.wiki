@@ -4,7 +4,6 @@
 ***
 Bienvenue sur la petite documentation d'OpenMC ! 
 Vous y trouverez des tutoriels pour ceux qui veulent commencer.
-Mais aussi le cahier des charges du plugin!
 
 👋 Pour ceux qui veulent commencer, il y a plusieurs tutoriels : 
 1. [❓ Comment Installer OpenMC ?](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9D%93-Comment-installer-OpenMC-%3F)
