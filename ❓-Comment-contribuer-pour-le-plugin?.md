@@ -2,7 +2,7 @@ Avant de contribuer, assurez vous que les modifications que vous souhaitez appor
 Et si vous n'avez point d'idée de faire quoi, allez voir le Millestones est dans chaque version il y aura forcément des choses à faire !
 https://github.com/ServerOpenMC/PluginV2/milestones
 
-:warning: **AFIN DE DEVELOPPER DES FEATURES OU DES FIXES, FAITE UNE BRANCHE DE VOTRE FORK (fix/<sujet>; feat/<sujet>; ...)**
+:warning: **AFIN DE DEVELOPPER DES FEATURES OU DES FIXES, FAITE UNE BRANCHE DE VOTRE FORK (fix/<sujet>; feat/<sujet>; ...), SINON VOTRE FORK VOUS METTERA DES COMMITS ANCIENS DATANT DES AUTRES PR QUE VOUS AURIEZ FAIT**
 
 ### **1️⃣ Etape 1 : Faire des petits commits par changement**
 - Séléctionner les fichiers pour faire un commit 
