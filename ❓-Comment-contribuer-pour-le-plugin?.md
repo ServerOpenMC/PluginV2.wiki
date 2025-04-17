@@ -24,6 +24,7 @@ oubliez pas de recliquez sur la notification “Commit anyway and push”
 
 Vous pouvez maintenant remplir les cases tel que le nom, remplir la description
 Maintenant il manque plus qu'à appuyer sur “Create pull request”
+Vous devez remplir la template de la Pull Request afin d'avoir une PR pas fermée.
 
 ![image](https://github.com/user-attachments/assets/66e690ed-1711-4fc8-bd53-ec5680d84296)
 
