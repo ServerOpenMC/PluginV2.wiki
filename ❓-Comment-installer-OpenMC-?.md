@@ -20,5 +20,10 @@ Il devrait avoir 0 plugin nécessaire or je vous conseille de vous munir des plu
 Vous devrez donc lancer votre serveur via le paper.jar que vous avez installez précédemment.
 Ensuite il vous manquera plus qu'a faire une installation basique en pensant à mettre les plugins dans le dossier plugins préalablement généré.
 
+**4️⃣ Étape 4 (Optionnelle) : Connecter une base de données**
+Vous avez la possibilité de connecter une base de données mysql au plugin.
+Par défaut, elle sera faite dans le dossier database.db (plugins/OpenMC/).
+Vous pouvez changer ce paramètre dans la configuration principale (plugins/OpenMC/config.yml)
+
 ### ❔ Des questions ou des difficultés ?
 On vous invite donc à aller sur le [serveur discord](https://discord.gg/aywen-communaute-1161296442577653802) dans le salon taverne-devs-3d
