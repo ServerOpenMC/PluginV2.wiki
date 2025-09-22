@@ -13,7 +13,7 @@ Il devrait avoir 0 plugin nécessaire or je vous conseille de vous munir des plu
 - LuckPerms
 - WorldEdit
 - WorldGuard
-⚠️ Cette feature est à moitié prise en charge ! Il peut y avoir des erreurs dans le lancement ! Si c'est le cas, faites nous le savoir
+\n⚠️ Cette feature est à moitié prise en charge ! Il peut y avoir des erreurs dans le lancement ! Si c'est le cas, faites nous le savoir
 
 **3️⃣ Etape 3 : Lancer le .jar du serveur**
 Vous devrez donc lancer votre serveur via le paper.jar que vous avez installez précédemment.
