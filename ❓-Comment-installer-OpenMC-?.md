@@ -7,8 +7,12 @@ Cliquez sur "Fork" et suivez les instructions nécessaires pour créer votre for
 **2️⃣ Etape 2 : Installer votre serveur**
 Vous devez vous munir de la version de plus récente de paper [voir ici](https://papermc.io/downloads/paper)
 Il devrait avoir 0 plugin nécessaire or je vous conseille de vous munir des plugins à la version la plus récente ! (si possible) : 
-- ItemAdder/LoneLibs/ProtocolLib/PlacerholderAPI
+- ItemAdder
+- ProtocolLib
+- PlacerholderAPI
 - LuckPerms
+- WorldEdit
+- WorldGuard
 
 **3️⃣ Etape 3 : Lancer le .jar du serveur**
 Vous devrez donc lancer votre serveur via le paper.jar que vous avez installez précédemment.
