@@ -20,7 +20,7 @@ Il devrait avoir 0 plugin nécessaire or je vous conseille de vous munir des plu
 Vous devrez donc lancer votre serveur via le paper.jar que vous avez installez précédemment.
 Ensuite il vous manquera plus qu'a faire une installation basique en pensant à mettre les plugins dans le dossier plugins préalablement généré.
 
-**4️⃣ Étape 4 (Optionnelle) : Connecter une base de données**
+**4️⃣ Étape 4 (Optionnel mais recommendé) : Connecter une base de données**
 Vous avez la possibilité de connecter une base de données mysql au plugin.
 Par défaut, elle sera faite dans le dossier database.db (plugins/OpenMC/).
 Vous pouvez changer ce paramètre dans la configuration principale (plugins/OpenMC/config.yml)
