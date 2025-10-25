@@ -2,12 +2,12 @@
 
 ## Table des matières
 
-1. [#lorm](#lorm "mention")
-2. [#integrer-un-manager-avec-ormlite](#integrer-un-manager-avec-ormlite "mention")
-   1. [#creer-un-objet-a-stocker](#creer-un-objet-a-stocker "mention")
-   2. [#initialiser-la-table-et-le-dao](#initialiser-la-table-et-le-dao "mention")
-   3. [#utiliser-le-dao](#utiliser-le-dao "mention")
-3. [#bonnes-pratiques](#bonnes-pratiques "mention")
+1. [#lorm](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#lorm)
+2. [#integrer-un-manager-avec-ormlite](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#integrer-un-manager-avec-ormlite)
+   1. [#creer-un-objet-a-stocker](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#creer-un-objet-a-stocker)
+   2. [#initialiser-la-table-et-le-dao](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#initialiser-la-table-et-le-dao)
+   3. [#utiliser-le-dao](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#utiliser-le-dao)
+3. [#bonnes-pratiques](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#bonnes-pratiques)
 
 ## L'ORM
 
