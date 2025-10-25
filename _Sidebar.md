@@ -6,7 +6,7 @@
 * ### ❓ [Comment faire une issue ?](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9D%93-Comment-faire-une-issue-%3F)
 
 ## Les Systemes Internes
-* ### ⚙️ [ORM](https://github.com/ServerOpenMC/PluginV2/wiki/)
+* ### ⚙️ [ORM](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM)
 * ### ⚙️ [Les Quêtes](https://github.com/ServerOpenMC/PluginV2/wiki/)
 * ### ⚙️ [Les Réformes](https://github.com/ServerOpenMC/PluginV2/wiki/)
 * ### ⚙️ [Les Intérêts](https://github.com/ServerOpenMC/PluginV2/wiki/)
