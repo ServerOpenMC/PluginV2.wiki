@@ -7,6 +7,6 @@
 
 ## Les Systemes Internes
 * ### ⚙️ [ORM](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM)
-* ### ⚙️ [Les Quêtes](https://github.com/ServerOpenMC/PluginV2/wiki/)
+* ### ⚙️ [Les Quêtes](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99Les-Qu%C3%AAtes)
 * ### ⚙️ [Les Réformes](https://github.com/ServerOpenMC/PluginV2/wiki/)
 * ### ⚙️ [Les Intérêts](https://github.com/ServerOpenMC/PluginV2/wiki/)
