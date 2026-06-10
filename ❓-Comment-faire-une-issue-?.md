@@ -1,14 +1,14 @@
-Une issue peut etre utilisé pour report un bug ou bien faire une proposition de features sans abus
-_vérifier bien si une issue est identique à la votre_
+Une issue peut être utilisé pour report un bug ou bien faire une proposition de features sans abus
+_vérifier bien si une issue est identique à la vôtre._
 
-**1️⃣ Etape 1 : La crée**
+**1️⃣ Etape 1 : La créer**
 
 Vous cliquerez donc sur New Issue afin de la créer
 ![image](https://github.com/user-attachments/assets/fc9d6113-ee26-48fa-8aee-64e48e441011)
 
 **2️⃣ Etape 2 : La décrire**
 
-Mettez comme nom un tag : [FEATURE], [BUG], ...
+Mettez comme nom un tag : [FEATURE], [BUG]...
 
 Et suivez la template. 
 
