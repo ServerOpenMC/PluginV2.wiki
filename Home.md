@@ -11,7 +11,7 @@ Vous y trouverez des tutoriels pour ceux qui veulent commencer.
 3. [❓ Comment faire une issue ?](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9D%93-Comment-faire-une-issue-%3F)
 
 Le wiki est encore en travaux, si vous voulez vous reseigner à propos de quelques choses, n'hésitez surtout pas à demander dans taverne-devs-3d
-https://github.com/ServerOpenMC/PluginV2/wiki/%F0%9F%9A%A7-W.I.P
+[Taches restantes](https://github.com/ServerOpenMC/PluginV2/wiki/%F0%9F%9A%A7-W.I.P)
 ***
 ## Merci à tous les contributeurs !
 Encore merci de votre contribution ❤️ 
