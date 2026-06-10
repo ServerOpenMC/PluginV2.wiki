@@ -6,7 +6,7 @@
 * ### ✍️️ [Conventions](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99-Les-Conventions)
 
 ## Les Systèmes Internes
-* ### 📦 [Les Textes](https://github.com/ServerOpenMC/PluginV2/wiki/)
+* ### 📦 [Les Textes](https://github.com/ServerOpenMC/PluginV2/wiki/%F0%9F%93%A6-Les-Textes)
 * ### ⚙️ [L'ORM](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM)
 * ### 📚 [Les APIs](https://github.com/ServerOpenMC/PluginV2/wiki/%F0%9F%93%9A-Les-APIs)
 * ### 📜️ [Les Quêtes](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99Les-Qu%C3%AAtes)
