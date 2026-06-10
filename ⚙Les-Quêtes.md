@@ -24,7 +24,7 @@ Le système de quêtes permet d'implémenter des objectifs pour les joueurs dans
 Le système est composé des éléments suivants :
 
 | Composant           | Description                                                                             |
-| ------------------- | --------------------------------------------------------------------------------------- |
+|---------------------|-----------------------------------------------------------------------------------------|
 | **Quête**           | Objet principal qui contient un nom, une description, une icône et une liste de paliers |
 | **Palier de Quête** | Niveau de progression avec un objectif et des récompenses                               |
 | **Étape de Quête**  | Sous-objectifs optionnels au sein d'un palier                                           |
@@ -82,35 +82,35 @@ public void loadDefaultQuests() {
 1. Une progression unique (*1*):
 
 ```java
-    @EventHandler
-    public void onPlayerBreakBlock(BlockBreakEvent event) {
-        if (event.getBlock().getType() == Material.DIAMOND_ORE) {
-            // incrementer la progression de la quête de 1
-            this.incrementProgress(event.getPlayer().getUniqueId());
-        }
+@EventHandler
+public void onPlayerBreakBlock(BlockBreakEvent event) {
+    if (event.getBlock().getType() == Material.DIAMOND_ORE) {
+        // incrementer la progression de la quête de 1
+        this.incrementProgress(event.getPlayer().getUniqueId());
     }
+}
 ```
 
 2. Une progression multiple (*n*):
 
 ```java
-    @EventHandler
-    public void onPlayerBreakBlock(FurnaceExtractEvent event) {
-        if (event.getBlock().getType() == Material.DIAMOND_ORE) {
-            if (event.getItemType().equals(Material.IRON_INGOT)) {
-                int amount = event.getItemAmount(); // Récupérer le nombre d'items extraits
-                // incrementer la progression de la quête de amount (n)
-                this.incrementProgress(event.getPlayer().getUniqueId(), amount);
-            }
+@EventHandler
+public void onPlayerBreakBlock(FurnaceExtractEvent event) {
+    if (event.getBlock().getType() == Material.DIAMOND_ORE) {
+        if (event.getItemType().equals(Material.IRON_INGOT)) {
+            int amount = event.getItemAmount(); // Récupérer le nombre d'items extraits
+            // incrementer la progression de la quête de amount (n)
+            this.incrementProgress(event.getPlayer().getUniqueId(), amount);
         }
     }
+}
 ```
 
 3. Progression avec les étapes:
 
 ```java
-        this.incrementStepProgress(playerUUID, 0); // Incrémente la progression de l'étape 0 (= index)
-        this.incrementProgress(playerUUID); // Incrémente la progression de la quête
+this.incrementStepProgress(playerUUID, 0); // Incrémente la progression de l'étape 0 (= index)
+this.incrementProgress(playerUUID); // Incrémente la progression de la quête
 ```
 
 ## Composants du système
@@ -121,21 +121,22 @@ Deux types de récompenses sont disponibles :
 
 1. **Récompenses en objets** (`QuestItemReward`) :
 
-   ```java
-   // Donne 5 diamants
-   new QuestItemReward(Material.DIAMOND, 5);
+```java
+// Donne 5 diamants
+new QuestItemReward(Material.DIAMOND, 5);
 
-   // Ou avec un ItemStack personnalisé
-   ItemStack customItem = new ItemStack(Material.DIAMOND_SWORD);
-   // Personnalisation de l'objet...
-   new QuestItemReward(customItem);
-   ```
+// Ou avec un ItemStack personnalisé
+ItemStack customItem = new ItemStack(Material.DIAMOND_SWORD);
+// Personnalisation de l'objet...
+new QuestItemReward(customItem);
+```
+
 2. **Récompenses en argent** (`QuestMoneyReward`) :
 
-   ```java
-   // Donne 500 unités de monnaie
-   new QuestMoneyReward(500);
-   ```
+```java
+// Donne 500 unités de monnaie
+new QuestMoneyReward(500);
+```
 
 ### Progression
 
