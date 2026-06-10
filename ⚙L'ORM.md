@@ -3,8 +3,8 @@
 ## Table des matières
 
 1. [L'ORM](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#lorm)
-2. [Integrer un manager avec ORMlite](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#integrer-un-manager-avec-ormlite)
-   1. [Creer un objet à stocker](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#creer-un-objet-a-stocker)
+2. [Intégrer un manager avec ORMlite](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#integrer-un-manager-avec-ormlite)
+   1. [Créer un objet à stocker](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#creer-un-objet-a-stocker)
    2. [Initialiser la table et le dao](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#initialiser-la-table-et-le-dao)
    3. [Utiliser le Dao](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#utiliser-le-dao)
 3. [Bonnes pratiques](https://github.com/ServerOpenMC/PluginV2/wiki/%E2%9A%99L'ORM#bonnes-pratiques)
@@ -86,7 +86,7 @@ Par convention dans la codebase **OpenMC**, le base de donnés est initialisée 
 Le `Dao` doit être initialisé avec le type à stocker dans la DB et le type du membre annoté avec `id = true`. Si le type n'a pas d'ID, un type quelconque peut être utilisé.
 
 {% hint style="warning" %}
-Attention, si vous utilisés le `Dao` dans la fonction `init_db` cela risque de bloquer les unit tests (je pense que c'est un problème avec les driver `h2` mais je ne suis pas sûre).
+Attention, si vous utilisez le `Dao` dans la fonction `init_db` cela risque de bloquer les unit tests (je pense que c'est un problème avec les driver `h2` mais je ne suis pas sûre).
 {% endhint %}
 
 ```java
@@ -106,7 +106,7 @@ Maintenant que vous avez votre table et votre `DAO`, vous pouvez commencer à ma
 * `queryForId` : Retourne l'élément avec l'ID donné.
 * `create` : Sauvegarde l'objet ou la liste d'objets donné(e).
 * `update` : Met à jour l'objet donné (fonctionne uniquement si le type a un `id = true`).
-* `createOrUpdate` : Créé l'objet si il n'existe pas et le met à jour s'il existe (fonctionne uniquement si le type a un `id = true`).
+* `createOrUpdate` : Créé l'objet s'il n'existe pas et le met à jour s'il existe (fonctionne uniquement si le type a un `id = true`).
 * `delete` : Supprime l'objet donné.
 
 Vous pouvez aussi créer des requêtes plus complexes à l'aide du `QueryBuilder` et du `DeleteBuilder`.
@@ -121,7 +121,7 @@ Pour plus d'informations rendez-vous sur la [documentation officielle](https://o
 
 ## Bonnes pratiques
 
-1. Garder le `Dao` en `private` sans `@Getter` afin de garder localiser les interactions avec la DB.
-2. Mettre les operations de sauvegarde dans des fonction asynchrones pour de meilleurs performances.
+1. Garder le `Dao` en `private` sans `@Getter` afin de garder localisées les interactions avec la DB.
+2. Mettre les operations de sauvegarde dans des fonctions asynchrones pour de meilleures performances.
 
 Rédigé par [PiquelChips](https://github.com/PiquelChips)
