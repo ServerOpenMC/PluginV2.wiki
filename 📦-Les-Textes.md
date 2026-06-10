@@ -88,7 +88,9 @@ feature.city.menu.main.cityName=Menu de la ville %1§s
 ```java
 Component menuCityName = TranslationsManager.translate("feature.city.menu.main.cityName", city.getName());
 ```
-Vous passer chaque paramètre en plus après avoir passé la clé de traduction. Vous pouvez mettre autant de paramètres que vous voulez (n'abusez juste pas svp). En revanche, à chaque nouveau paramètre, il faudra incémenter le compteur dans les properties. Avec 2 paramètres, on aura donc `%1§s` pour le 1er passé dans le code et `%2§s` pour le deuxième, et ainsi de suite...
+Vous passer chaque paramètre en plus après avoir passé la clé de traduction. Vous pouvez mettre autant de paramètres que vous voulez. En revanche, à chaque nouveau paramètre, il faudra incémenter le compteur dans les properties. Avec 2 paramètres, on aura donc `%1§s` pour le 1er passé dans le code et `%2§s` pour le deuxième, et ainsi de suite... 
+
+Ne mettez surtout pas des couleurs mini message (ex. <gray>) autour d'un argument, l'argument ne prendra jamais la couleur, il suffit d'hardcoder la couleur dans le component de l'argument
 
 ### Traduire dans d'autres langues
 Pour traduire dans d'autres langues, il faut, si besoin, créer un dossier pour la langue dans `resources/translations` ainsi que le le fichier avec le nom de la feature. Les traductions peuvent être faites avec l'IA, tant que quelqu'un revérifie derrière qu'elle n'a pas fait n'importe quoi, et teste bien les messages.
