@@ -9,7 +9,7 @@
 
 ## MenuLib
 ### Créer un Menu
-[MenuLib](https://githuc.com/XernasDev/menulib) est une librairie de menus Minecraft originellement créée à part d'OpenMC mais a été intégrée au projet pour l'adapter aux besoins. Elle permet de créer un menu très simplment, en créant une classe qui hérite de `Menu` :
+[MenuLib](https://github.com/XernasDev/menulib) est une librairie de menus Minecraft originellement créée à part d'OpenMC mais a été intégrée au projet pour l'adapter aux besoins. Elle permet de créer un menu très simplment, en créant une classe qui hérite de `Menu` :
 ```java
 public class WikiMenu extends Menu {
 
