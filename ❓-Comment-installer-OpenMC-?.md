@@ -13,7 +13,7 @@ Il devrait n'y avoir aucun plugin nécessaire or, je vous conseille de vous muni
 - WorldEdit
 - WorldGuard
 
-⚠️ Cette feature est à moitié prise en charge ! Il peut y avoir des erreurs dans le lancement ! Si c'est le cas, faites nous le savoir
+⚠️ La fonctionnalité de lancer OpenMC sans les dépendances est expérimentale ! Il peut y avoir des erreurs dans le lancement ! Si c'est le cas, faites nous le savoir
 
 **3️⃣ Etape 3 : Lancer le .jar du serveur**
 Vous devrez donc lancer votre serveur via le paper.jar que vous avez téléchargé précédemment. N'oubliez pas d'accepter l'eula de Mojang.
